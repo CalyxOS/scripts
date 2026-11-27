@@ -7,7 +7,7 @@ device_repos=(
 )
 
 # Updated manually
-readonly build_id="FP5.VT32.C.116"
+readonly build_id="FP5.VT34.C.120"
 
-readonly image_url="https://android-builds.fairphone.com/FP5/A15/FP5-VT32-factory.zip"
-readonly image_sha256="1f31e462b234448bcc90212650039ca0ab4520a7c79801c399db11e565b3519c"
+readonly image_url="https://android-builds.fairphone.com/FP5/A15/FP5-VT34-factory.zip"
+readonly image_sha256="5a2a3952548f401cce740e2106365108eac46d6fee1d0b34e8d23f3862750622"
